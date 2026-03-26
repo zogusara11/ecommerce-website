@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Thank You</title>
+
+  <script src="js/cookiemanager.js"></script>
+  <script>
+    if (getCookie("flag") != "true") {
+      location.href = "login.html";
+    }
+
+    // clear the cart when page loads
+    let user = getCookie("whoami");
+    if (user) {
+      setCookie(user + "cart", "", -1);
+    }
+  </script>
+</head>
+
+<body>
+
+<h1>Thank you for your order!</h1>
+
+<p>Your order has been completed successfully.</p>
+
+<br>
+<a href="products.html">Continue Shopping</a>
+
+</body>
+</html>

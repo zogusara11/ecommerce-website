@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <script src="js/cookiemanager.js"></script>
+  <script>
+    if (getCookie("flag") != "true") {
+      location.href = "login.html";
+    }
+  </script>
+</head>
+<body>
+
+<h1>Welcome, <script>document.write(getCookie("whoami"));</script></h1>
+
+<ul>
+  <li><a href="products.html">View Products</a></li>
+  <li><a href="cart.html">View Cart</a></li>
+  <li><a href="logoff.html">Log Off</a></li>
+</ul>
+
+</body>
+</html>
